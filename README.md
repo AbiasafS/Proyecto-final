@@ -14,9 +14,10 @@ python3 -m http.server 5500
 
 Después abrir `http://127.0.0.1:5500/`.
 
-## Slider y animaciones
+## Carruseles y animaciones
 
-- El hero es una lista `<ul class="rslides" id="heroSlider">`. En `js/main.js` se inicializa con ResponsiveSlides.js; las flechas y los puntos se generan dentro de `#heroNav`.
+- La portada es una lista `<ul class="rslides carrusel-portada" id="carruselPortada">`. En `js/main.js` se inicializa con ResponsiveSlides.js; las flechas y los puntos se generan dentro de `#controlesPortada`.
+- Los testimonios usan CSS Scroll Snap y `js/carrusel.js`: botones anterior/siguiente, puntos, teclado y estado accesible, siguiendo la guía de [carousel best practices](https://web.dev/articles/carousel-best-practices?hl=es-419).
 - Las secciones que aparecen al hacer scroll llevan las clases `wow fadeInUp`. WOW.js se inicializa al final de `js/main.js` y usa Animate.css para la animación.
 
 ## Estructura
@@ -26,10 +27,11 @@ Proyecto final/
 ├── index.html
 ├── css/
 │   ├── style.css
-│   └── vendor/          # Owl Carousel, Fancybox, Animate.css
+│   └── vendor/          # Fancybox y Animate.css
 ├── js/
 │   ├── main.js
-│   └── vendor/          # jQuery, ResponsiveSlides, Owl Carousel, Fancybox y WOW.js
+│   ├── carrusel.js
+│   └── vendor/          # jQuery, ResponsiveSlides, Fancybox y WOW.js
 ├── Imagenes/
 │   ├── hero/
 │   ├── proyectos/
@@ -43,14 +45,14 @@ Proyecto final/
 ## Requerimientos cubiertos
 
 1. **Landing page con menú de anclas:** `index.html` y enlaces `#inicio`, `#servicios`, etc.
-2. **Menú móvil desplegable:** hamburguesa con CSS, JavaScript y jQuery en `js/main.js`.
+2. **Menú móvil desplegable:** hamburguesa con CSS y unas pocas líneas de JavaScript en `js/main.js`.
 3. **Responsive para 430 px y 1200 px:** estilos base y media queries en `css/style.css`.
 4. **Media queries:** bloques `max-width: 900px`, `600px` y `430px`.
 5. **Etiquetas semánticas, Flexbox y Grid:** `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`; grids en servicios, proyectos, contacto y footer.
 6. **Imágenes del tema:** fotografías locales optimizadas en `Imagenes/`.
 7. **Filtros CSS:** `filter` en las imágenes del hero, "Nosotros" y proyectos.
 8. **Slider de fotos con JavaScript:** hero con **ResponsiveSlides.js**, flechas, puntos y texto distinto por diapositiva.
-9. **Botón para subir:** enlace fijo `#backToTop` hacia `#inicio`.
+9. **Botón para subir:** enlace fijo `#volverArriba` hacia `#inicio`.
 10. **Paleta de 3 colores:** negro, verde y blanco/gris claro.
 11. **Dos tipografías:** Montserrat para títulos y Open Sans para texto.
 12. **Variables CSS3:** declaradas en `:root`.
@@ -65,13 +67,13 @@ Proyecto final/
 21. **Acordeón con jQuery:** preguntas frecuentes en la sección de contacto.
 22. **Fancybox:** galería de proyectos con `data-fancybox`.
 23. **Modal:** ventana de promoción con cierre, fondo oscuro y foco.
-24. **Librería de carrusel:** Owl Carousel en la sección de testimonios.
+24. **Carrusel de testimonios:** scroll snap nativo y `js/carrusel.js` con controles, puntos y accesibilidad.
 25. **GitHub:** URL del repositorio en `enlace_github.txt`.
 
 ## Notas
 
 - El video y las imágenes están dentro del proyecto para que la página funcione sin depender de un servicio externo.
-- Las librerías de jQuery, ResponsiveSlides, Owl Carousel, Fancybox, WOW.js y Animate.css están en `js/vendor` y `css/vendor`.
+- Las librerías de jQuery, ResponsiveSlides, Fancybox, WOW.js y Animate.css están en `js/vendor` y `css/vendor`. El carrusel de testimonios es propio y vive en `js/carrusel.js`.
 - Solo las tipografías de Google Fonts y los iconos de Font Awesome se cargan por CDN.
 - Las fotografías del template y el video de Pexels se utilizan con fines educativos.
 - El formulario es demostrativo: valida los campos y muestra un mensaje, pero no envía correos a un servidor.

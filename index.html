@@ -12,120 +12,118 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&amp;family=Open+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="css/vendor/owl.carousel.min.css">
-  <link rel="stylesheet" href="css/vendor/owl.theme.default.min.css">
   <link rel="stylesheet" href="css/vendor/fancybox.css">
   <link rel="stylesheet" href="css/vendor/animate.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="enlace-saltar" href="#contenido">Saltar al contenido</a>
 
-  <header class="site-header" id="cabecera">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio" aria-label="Jabal, ir al inicio">
-        <img class="brand-logo" src="Imagenes/logo-icono.png" alt="Logotipo de Jabal" width="54" height="54">
-        <span class="brand-text">
+  <header class="cabecera-sitio" id="cabecera">
+    <div class="contenedor interior-cabecera">
+      <a class="marca" href="#inicio" aria-label="Jabal, ir al inicio">
+        <img class="logo-marca" src="Imagenes/logo-icono.png" alt="Logotipo de Jabal" width="54" height="54">
+        <span class="texto-marca">
           <strong>JABAL</strong>
           <small>Agencia Creativa</small>
         </span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-controls="menuPrincipal" aria-expanded="false">
+      <button class="boton-menu" id="botonMenu" type="button" aria-label="Abrir menú" aria-controls="menuPrincipal" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <nav class="nav" id="menuPrincipal" aria-label="Navegación principal">
-        <ul class="nav-list">
-          <li><a class="nav-link active" href="#inicio">Inicio</a></li>
-          <li><a class="nav-link" href="#servicios">Servicios</a></li>
-          <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
-          <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
-          <li><a class="nav-link" href="#testimonios">Testimonios</a></li>
-          <li><a class="nav-link nav-link--cta" href="#contacto">Contacto</a></li>
+      <nav class="navegacion" id="menuPrincipal" aria-label="Navegación principal">
+        <ul class="lista-navegacion">
+          <li><a class="enlace-navegacion activo" href="#inicio">Inicio</a></li>
+          <li><a class="enlace-navegacion" href="#servicios">Servicios</a></li>
+          <li><a class="enlace-navegacion" href="#nosotros">Nosotros</a></li>
+          <li><a class="enlace-navegacion" href="#proyectos">Proyectos</a></li>
+          <li><a class="enlace-navegacion" href="#testimonios">Testimonios</a></li>
+          <li><a class="enlace-navegacion enlace-navegacion--contacto" href="#contacto">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="contenido">
-    <!-- HERO / SLIDER CON RESPONSIVESLIDES.JS -->
-    <section class="hero" id="inicio" aria-label="Presentación de la agencia">
-      <ul class="rslides hero-slider" id="heroSlider">
+    <!-- PORTADA / CARRUSEL CON RESPONSIVESLIDES.JS -->
+    <section class="portada" id="inicio" aria-label="Presentación de la agencia">
+      <ul class="rslides carrusel-portada" id="carruselPortada">
         <li>
-          <img class="hero-img" src="Imagenes/hero/hero-1.jpg" alt="Equipo creativo trabajando en una oficina moderna" width="1600" height="1068" fetchpriority="high">
-          <div class="hero-overlay"></div>
-          <div class="container hero-content">
-            <span class="eyebrow">Agencia creativa</span>
-            <h1 class="hero-title">Creamos marcas que conectan</h1>
-            <p class="hero-text">Diseño, estrategia y tecnología para que tu negocio destaque y conecte con las personas correctas.</p>
-            <div class="hero-actions">
-              <a class="btn btn--primary" href="#proyectos">Ver proyectos <i class="fa-solid fa-arrow-right"></i></a>
-              <button class="btn btn--ghost" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
+          <img class="imagen-portada" src="Imagenes/hero/hero-1.jpg" alt="Equipo creativo trabajando en una oficina moderna" width="1600" height="1068" fetchpriority="high">
+          <div class="capa-portada"></div>
+          <div class="contenedor contenido-portada">
+            <span class="antetitulo">Agencia creativa</span>
+            <h1 class="titulo-portada">Creamos marcas que conectan</h1>
+            <p class="texto-portada">Diseño, estrategia y tecnología para que tu negocio destaque y conecte con las personas correctas.</p>
+            <div class="acciones-portada">
+              <a class="boton boton--principal" href="#proyectos">Ver proyectos <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="boton boton--fantasma" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
             </div>
           </div>
         </li>
 
         <li>
-          <img class="hero-img" src="Imagenes/hero/hero-2.jpg" alt="Diseñadora trabajando en una mesa de trabajo" width="1600" height="1068" loading="lazy">
-          <div class="hero-overlay"></div>
-          <div class="container hero-content">
-            <span class="eyebrow">Estrategia digital</span>
-            <h2 class="hero-title">Ideas que se convierten en experiencias</h2>
-            <p class="hero-text">Campañas digitales con identidad, propósito y resultados medibles para tu marca.</p>
-            <div class="hero-actions">
-              <a class="btn btn--primary" href="#servicios">Conoce los servicios <i class="fa-solid fa-arrow-right"></i></a>
-              <button class="btn btn--ghost" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
+          <img class="imagen-portada" src="Imagenes/hero/hero-2.jpg" alt="Diseñadora trabajando en una mesa de trabajo" width="1600" height="1068" loading="lazy">
+          <div class="capa-portada"></div>
+          <div class="contenedor contenido-portada">
+            <span class="antetitulo">Estrategia digital</span>
+            <h2 class="titulo-portada">Ideas que se convierten en experiencias</h2>
+            <p class="texto-portada">Campañas digitales con identidad, propósito y resultados medibles para tu marca.</p>
+            <div class="acciones-portada">
+              <a class="boton boton--principal" href="#servicios">Conoce los servicios <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="boton boton--fantasma" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
             </div>
           </div>
         </li>
 
         <li>
-          <img class="hero-img" src="Imagenes/hero/hero-3.jpg" alt="Espacio de trabajo creativo con computadoras" width="1600" height="1067" loading="lazy">
-          <div class="hero-overlay"></div>
-          <div class="container hero-content">
-            <span class="eyebrow">Equipo multidisciplinario</span>
-            <h2 class="hero-title">Tu visión, nuestra creatividad</h2>
-            <p class="hero-text">Un equipo de diseño, desarrollo y marketing listo para hacer crecer tu proyecto.</p>
-            <div class="hero-actions">
-              <a class="btn btn--primary" href="#contacto">Iniciar un proyecto <i class="fa-solid fa-arrow-right"></i></a>
-              <button class="btn btn--ghost" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
+          <img class="imagen-portada" src="Imagenes/hero/hero-3.jpg" alt="Espacio de trabajo creativo con computadoras" width="1600" height="1067" loading="lazy">
+          <div class="capa-portada"></div>
+          <div class="contenedor contenido-portada">
+            <span class="antetitulo">Equipo multidisciplinario</span>
+            <h2 class="titulo-portada">Tu visión, nuestra creatividad</h2>
+            <p class="texto-portada">Un equipo de diseño, desarrollo y marketing listo para hacer crecer tu proyecto.</p>
+            <div class="acciones-portada">
+              <a class="boton boton--principal" href="#contacto">Iniciar un proyecto <i class="fa-solid fa-arrow-right"></i></a>
+              <button class="boton boton--fantasma" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
             </div>
           </div>
         </li>
       </ul>
 
       <!-- ResponsiveSlides coloca aquí las flechas y los puntos -->
-      <div class="hero-controls" id="heroNav"></div>
+      <div class="controles-portada" id="controlesPortada"></div>
 
-      <span class="shape shape--circle" aria-hidden="true"></span>
-      <span class="shape shape--square" aria-hidden="true"></span>
-      <span class="shape shape--triangle" aria-hidden="true"></span>
+      <span class="forma forma--circulo" aria-hidden="true"></span>
+      <span class="forma forma--cuadrado" aria-hidden="true"></span>
+      <span class="forma forma--triangulo" aria-hidden="true"></span>
 
-      <a class="hero-scroll" href="#servicios" aria-label="Bajar a servicios">
+      <a class="desplazar-portada" href="#servicios" aria-label="Bajar a servicios">
         <i class="fa-solid fa-chevron-down"></i>
       </a>
     </section>
 
     <!-- DATOS RÁPIDOS -->
-    <section class="stats" aria-label="Datos de la agencia">
-      <div class="container stats-grid">
-        <div class="stat">
+    <section class="datos" aria-label="Datos de la agencia">
+      <div class="contenedor rejilla-datos">
+        <div class="dato">
           <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
           <div><strong>250+</strong><span>Proyectos entregados</span></div>
         </div>
-        <div class="stat">
+        <div class="dato">
           <i class="fa-solid fa-face-smile" aria-hidden="true"></i>
           <div><strong>98%</strong><span>Clientes satisfechos</span></div>
         </div>
-        <div class="stat">
+        <div class="dato">
           <i class="fa-solid fa-award" aria-hidden="true"></i>
           <div><strong>12</strong><span>Años de experiencia</span></div>
         </div>
-        <div class="stat">
+        <div class="dato">
           <i class="fa-solid fa-headset" aria-hidden="true"></i>
           <div><strong>24/7</strong><span>Soporte creativo</span></div>
         </div>
@@ -133,77 +131,77 @@
     </section>
 
     <!-- SERVICIOS -->
-    <section class="section section--light" id="servicios">
-      <div class="container">
-        <header class="section-header section-header--center wow fadeInUp">
-          <span class="eyebrow">Servicios</span>
-          <h2 class="section-title">Todo lo que tu marca necesita</h2>
-          <p class="section-text">Combinamos creatividad y estrategia para construir marcas claras, memorables y listas para crecer.</p>
+    <section class="seccion seccion--clara" id="servicios">
+      <div class="contenedor">
+        <header class="encabezado-seccion encabezado-seccion--centrado wow fadeInUp">
+          <span class="antetitulo">Servicios</span>
+          <h2 class="titulo-seccion">Todo lo que tu marca necesita</h2>
+          <p class="texto-seccion">Combinamos creatividad y estrategia para construir marcas claras, memorables y listas para crecer.</p>
         </header>
 
-        <div class="services-grid">
-          <article class="service-card wow fadeInUp">
-            <div class="service-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
+        <div class="rejilla-servicios">
+          <article class="tarjeta-servicio wow fadeInUp">
+            <div class="icono-servicio"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
             <h3>Branding e identidad</h3>
             <p>Creamos logotipos, paletas y sistemas visuales con personalidad propia.</p>
-            <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="enlace-servicio" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card wow fadeInUp">
-            <div class="service-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+          <article class="tarjeta-servicio wow fadeInUp">
+            <div class="icono-servicio"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
             <h3>Diseño y desarrollo web</h3>
             <p>Sitios rápidos, responsivos y pensados para convertir visitas en clientes.</p>
-            <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="enlace-servicio" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card wow fadeInUp">
-            <div class="service-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
+          <article class="tarjeta-servicio wow fadeInUp">
+            <div class="icono-servicio"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
             <h3>Marketing digital</h3>
             <p>Contenido y campañas que conectan con tu audiencia en el momento correcto.</p>
-            <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="enlace-servicio" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card wow fadeInUp">
-            <div class="service-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
+          <article class="tarjeta-servicio wow fadeInUp">
+            <div class="icono-servicio"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
             <h3>Aplicaciones móviles</h3>
             <p>Experiencias ágiles y funcionales para tus clientes desde cualquier dispositivo.</p>
-            <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="enlace-servicio" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card wow fadeInUp">
-            <div class="service-icon"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div>
+          <article class="tarjeta-servicio wow fadeInUp">
+            <div class="icono-servicio"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div>
             <h3>Diseño UI/UX</h3>
             <p>Interfaces limpias e intuitivas que hacen fácil lo que tu usuario necesita.</p>
-            <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="enlace-servicio" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card wow fadeInUp">
-            <div class="service-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+          <article class="tarjeta-servicio wow fadeInUp">
+            <div class="icono-servicio"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
             <h3>SEO y analítica</h3>
             <p>Medimos, optimizamos y mejoramos la visibilidad de tu negocio en buscadores.</p>
-            <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="enlace-servicio" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
         </div>
       </div>
     </section>
 
     <!-- NOSOTROS -->
-    <section class="section section--white" id="nosotros">
-      <div class="container about">
-        <div class="about-media wow fadeInUp">
-          <span class="about-shape" aria-hidden="true"></span>
-          <img class="about-img" src="Imagenes/nosotros.jpg" alt="Equipo de Jabal trabajando en una junta creativa" width="700" height="600" loading="lazy">
-          <div class="about-badge">
+    <section class="seccion seccion--blanca" id="nosotros">
+      <div class="contenedor nosotros">
+        <div class="medios-nosotros wow fadeInUp">
+          <span class="forma-nosotros" aria-hidden="true"></span>
+          <img class="imagen-nosotros" src="Imagenes/nosotros.jpg" alt="Equipo de Jabal trabajando en una junta creativa" width="700" height="600" loading="lazy">
+          <div class="insignia-nosotros">
             <strong>12</strong>
             <span>años creando</span>
           </div>
         </div>
 
-        <div class="about-content wow fadeInUp">
-          <span class="eyebrow">Nosotros</span>
-          <h2 class="section-title">Ideas simples, resultados grandes</h2>
+        <div class="contenido-nosotros wow fadeInUp">
+          <span class="antetitulo">Nosotros</span>
+          <h2 class="titulo-seccion">Ideas simples, resultados grandes</h2>
           <p>En Jabal creemos que una buena idea no necesita ruido. Necesita claridad, una estrategia sólida y un equipo que la ejecute con detalle.</p>
-          <ul class="checklist">
+          <ul class="lista-verificacion">
             <li><i class="fa-solid fa-check" aria-hidden="true"></i> Estrategia de marca</li>
             <li><i class="fa-solid fa-check" aria-hidden="true"></i> Diseño gráfico</li>
             <li><i class="fa-solid fa-check" aria-hidden="true"></i> Desarrollo web</li>
@@ -211,18 +209,18 @@
             <li><i class="fa-solid fa-check" aria-hidden="true"></i> Campañas y publicidad</li>
             <li><i class="fa-solid fa-check" aria-hidden="true"></i> Acompañamiento continuo</li>
           </ul>
-          <a class="btn btn--dark" href="#contacto">Trabajemos juntos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="boton boton--oscuro" href="#contacto">Trabajemos juntos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
     </section>
 
     <!-- VIDEO + PARALLAX -->
-    <section class="video-section" aria-label="Video de presentación">
-      <div class="container video-content wow fadeInUp">
-        <span class="eyebrow eyebrow--light">Conócenos</span>
-        <h2 class="section-title">Así trabajamos en Jabal</h2>
-        <p class="section-text">Un vistazo a nuestro proceso creativo y a la forma en que convertimos ideas en proyectos reales.</p>
-        <div class="video-frame">
+    <section class="seccion-video" aria-label="Video de presentación">
+      <div class="contenedor contenido-video wow fadeInUp">
+        <span class="antetitulo antetitulo--claro">Conócenos</span>
+        <h2 class="titulo-seccion">Así trabajamos en Jabal</h2>
+        <p class="texto-seccion">Un vistazo a nuestro proceso creativo y a la forma en que convertimos ideas en proyectos reales.</p>
+        <div class="marco-video">
           <video controls playsinline preload="metadata" poster="Imagenes/fondo/video-bg.jpg" aria-label="Video de presentación de Jabal">
             <source src="Imagenes/video/agencia.mp4" type="video/mp4">
             Tu navegador no soporta la etiqueta de video.
@@ -232,77 +230,77 @@
     </section>
 
     <!-- PROYECTOS + FANCYBOX -->
-    <section class="section section--light" id="proyectos">
-      <div class="container">
-        <header class="section-header section-header--center wow fadeInUp">
-          <span class="eyebrow">Proyectos</span>
-          <h2 class="section-title">Trabajos que hablan por nosotros</h2>
-          <p class="section-text">Una selección de marcas, sitios y campañas que hemos desarrollado para clientes de distintos giros.</p>
+    <section class="seccion seccion--clara" id="proyectos">
+      <div class="contenedor">
+        <header class="encabezado-seccion encabezado-seccion--centrado wow fadeInUp">
+          <span class="antetitulo">Proyectos</span>
+          <h2 class="titulo-seccion">Trabajos que hablan por nosotros</h2>
+          <p class="texto-seccion">Una selección de marcas, sitios y campañas que hemos desarrollado para clientes de distintos giros.</p>
         </header>
 
-        <div class="projects-grid">
-          <article class="project-card wow fadeInUp">
-            <a class="project-link" href="Imagenes/proyectos/proyecto-1.jpg" data-fancybox="proyectos" data-caption="Identidad Nova — Branding">
-              <img class="project-img" src="Imagenes/proyectos/proyecto-1.jpg" alt="Proyecto de identidad visual para Nova" width="800" height="600" loading="lazy">
-              <div class="project-overlay">
-                <span class="project-cat">Branding</span>
-                <h3 class="project-title">Identidad Nova</h3>
-                <span class="project-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+        <div class="rejilla-proyectos">
+          <article class="tarjeta-proyecto wow fadeInUp">
+            <a class="enlace-proyecto" href="Imagenes/proyectos/proyecto-1.jpg" data-fancybox="proyectos" data-caption="Identidad Nova — Branding">
+              <img class="imagen-proyecto" src="Imagenes/proyectos/proyecto-1.jpg" alt="Proyecto de identidad visual para Nova" width="800" height="600" loading="lazy">
+              <div class="capa-proyecto">
+                <span class="categoria-proyecto">Branding</span>
+                <h3 class="titulo-proyecto">Identidad Nova</h3>
+                <span class="icono-proyecto"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
               </div>
             </a>
           </article>
 
-          <article class="project-card wow fadeInUp">
-            <a class="project-link" href="Imagenes/proyectos/proyecto-2.jpg" data-fancybox="proyectos" data-caption="E-commerce Lumen — Diseño web">
-              <img class="project-img" src="Imagenes/proyectos/proyecto-2.jpg" alt="Proyecto de tienda en línea para Lumen" width="800" height="600" loading="lazy">
-              <div class="project-overlay">
-                <span class="project-cat">Diseño web</span>
-                <h3 class="project-title">E-commerce Lumen</h3>
-                <span class="project-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          <article class="tarjeta-proyecto wow fadeInUp">
+            <a class="enlace-proyecto" href="Imagenes/proyectos/proyecto-2.jpg" data-fancybox="proyectos" data-caption="E-commerce Lumen — Diseño web">
+              <img class="imagen-proyecto" src="Imagenes/proyectos/proyecto-2.jpg" alt="Proyecto de tienda en línea para Lumen" width="800" height="600" loading="lazy">
+              <div class="capa-proyecto">
+                <span class="categoria-proyecto">Diseño web</span>
+                <h3 class="titulo-proyecto">E-commerce Lumen</h3>
+                <span class="icono-proyecto"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
               </div>
             </a>
           </article>
 
-          <article class="project-card wow fadeInUp">
-            <a class="project-link" href="Imagenes/proyectos/proyecto-3.jpg" data-fancybox="proyectos" data-caption="Campaña Aurora — Marketing digital">
-              <img class="project-img" src="Imagenes/proyectos/proyecto-3.jpg" alt="Proyecto de campaña digital para Aurora" width="800" height="600" loading="lazy">
-              <div class="project-overlay">
-                <span class="project-cat">Marketing</span>
-                <h3 class="project-title">Campaña Aurora</h3>
-                <span class="project-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          <article class="tarjeta-proyecto wow fadeInUp">
+            <a class="enlace-proyecto" href="Imagenes/proyectos/proyecto-3.jpg" data-fancybox="proyectos" data-caption="Campaña Aurora — Marketing digital">
+              <img class="imagen-proyecto" src="Imagenes/proyectos/proyecto-3.jpg" alt="Proyecto de campaña digital para Aurora" width="800" height="600" loading="lazy">
+              <div class="capa-proyecto">
+                <span class="categoria-proyecto">Marketing</span>
+                <h3 class="titulo-proyecto">Campaña Aurora</h3>
+                <span class="icono-proyecto"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
               </div>
             </a>
           </article>
 
-          <article class="project-card wow fadeInUp">
-            <a class="project-link" href="Imagenes/proyectos/proyecto-4.jpg" data-fancybox="proyectos" data-caption="App Move — Desarrollo móvil">
-              <img class="project-img" src="Imagenes/proyectos/proyecto-4.jpg" alt="Proyecto de aplicación móvil Move" width="800" height="600" loading="lazy">
-              <div class="project-overlay">
-                <span class="project-cat">Desarrollo</span>
-                <h3 class="project-title">App Move</h3>
-                <span class="project-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          <article class="tarjeta-proyecto wow fadeInUp">
+            <a class="enlace-proyecto" href="Imagenes/proyectos/proyecto-4.jpg" data-fancybox="proyectos" data-caption="App Move — Desarrollo móvil">
+              <img class="imagen-proyecto" src="Imagenes/proyectos/proyecto-4.jpg" alt="Proyecto de aplicación móvil Move" width="800" height="600" loading="lazy">
+              <div class="capa-proyecto">
+                <span class="categoria-proyecto">Desarrollo</span>
+                <h3 class="titulo-proyecto">App Move</h3>
+                <span class="icono-proyecto"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
               </div>
             </a>
           </article>
 
-          <article class="project-card wow fadeInUp">
-            <a class="project-link" href="Imagenes/proyectos/proyecto-5.jpg" data-fancybox="proyectos" data-caption="Editorial Bruma — Diseño UI/UX">
-              <img class="project-img" src="Imagenes/proyectos/proyecto-5.jpg" alt="Proyecto editorial Bruma" width="800" height="600" loading="lazy">
-              <div class="project-overlay">
-                <span class="project-cat">UI/UX</span>
-                <h3 class="project-title">Editorial Bruma</h3>
-                <span class="project-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          <article class="tarjeta-proyecto wow fadeInUp">
+            <a class="enlace-proyecto" href="Imagenes/proyectos/proyecto-5.jpg" data-fancybox="proyectos" data-caption="Editorial Bruma — Diseño UI/UX">
+              <img class="imagen-proyecto" src="Imagenes/proyectos/proyecto-5.jpg" alt="Proyecto editorial Bruma" width="800" height="600" loading="lazy">
+              <div class="capa-proyecto">
+                <span class="categoria-proyecto">UI/UX</span>
+                <h3 class="titulo-proyecto">Editorial Bruma</h3>
+                <span class="icono-proyecto"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
               </div>
             </a>
           </article>
 
-          <article class="project-card wow fadeInUp">
-            <a class="project-link" href="Imagenes/proyectos/proyecto-6.jpg" data-fancybox="proyectos" data-caption="SEO Atlas — Posicionamiento web">
-              <img class="project-img" src="Imagenes/proyectos/proyecto-6.jpg" alt="Proyecto de posicionamiento web para Atlas" width="800" height="600" loading="lazy">
-              <div class="project-overlay">
-                <span class="project-cat">SEO</span>
-                <h3 class="project-title">SEO Atlas</h3>
-                <span class="project-icon"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          <article class="tarjeta-proyecto wow fadeInUp">
+            <a class="enlace-proyecto" href="Imagenes/proyectos/proyecto-6.jpg" data-fancybox="proyectos" data-caption="SEO Atlas — Posicionamiento web">
+              <img class="imagen-proyecto" src="Imagenes/proyectos/proyecto-6.jpg" alt="Proyecto de posicionamiento web para Atlas" width="800" height="600" loading="lazy">
+              <div class="capa-proyecto">
+                <span class="categoria-proyecto">SEO</span>
+                <h3 class="titulo-proyecto">SEO Atlas</h3>
+                <span class="icono-proyecto"><i class="fa-solid fa-plus" aria-hidden="true"></i></span>
               </div>
             </a>
           </article>
@@ -310,172 +308,185 @@
       </div>
     </section>
 
-    <!-- TESTIMONIOS / OWL CAROUSEL -->
-    <section class="section section--dark" id="testimonios">
-      <div class="container">
-        <header class="section-header section-header--light wow fadeInUp">
-          <span class="eyebrow">Testimonios</span>
-          <h2 class="section-title">Lo que dicen nuestros clientes</h2>
-          <p class="section-text">Relaciones cercanas y resultados que se notan. Esto es lo que opinan quienes han trabajado con nosotros.</p>
+    <!-- TESTIMONIOS / CARRUSEL CON SCROLL SNAP -->
+    <section class="seccion seccion--oscura" id="testimonios">
+      <div class="contenedor">
+        <header class="encabezado-seccion encabezado-seccion--claro wow fadeInUp">
+          <span class="antetitulo">Testimonios</span>
+          <h2 class="titulo-seccion">Lo que dicen nuestros clientes</h2>
+          <p class="texto-seccion">Relaciones cercanas y resultados que se notan. Esto es lo que opinan quienes han trabajado con nosotros.</p>
         </header>
 
-        <div class="owl-carousel owl-theme" id="testimoniosCarrusel">
-          <article class="testimonial">
-            <div class="testimonial-header">
-              <img class="testimonial-avatar" src="Imagenes/testimonios/cliente-1.jpg" alt="Fotografía de Ana Torres" width="200" height="200" loading="lazy">
-              <div class="testimonial-info">
-                <h3>Ana Torres</h3>
-                <span>CEO de Nova Studio</span>
+        <div class="carrusel" id="carruselTestimonios" data-carrusel data-nombre="Testimonio" aria-roledescription="carrusel" aria-label="Testimonios de clientes">
+          <div class="carrusel-pista" id="pistaTestimonios" tabindex="0">
+            <article class="testimonio" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+              <div class="encabezado-testimonio">
+                <img class="avatar-testimonio" src="Imagenes/testimonios/cliente-1.jpg" alt="Fotografía de Ana Torres" width="200" height="200" loading="lazy">
+                <div class="informacion-testimonio">
+                  <h3>Ana Torres</h3>
+                  <span>CEO de Nova Studio</span>
+                </div>
+                <i class="fa-solid fa-quote-right cita-testimonio" aria-hidden="true"></i>
               </div>
-              <i class="fa-solid fa-quote-right testimonial-quote" aria-hidden="true"></i>
-            </div>
-            <p class="testimonial-text">“Jabal transformó nuestra identidad por completo. Ahora la marca se siente clara, profesional y mucho más cercana a nuestros clientes.”</p>
-            <div class="stars" aria-label="Calificación de 5 estrellas">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-            </div>
-          </article>
+              <p class="texto-testimonio">“Jabal transformó nuestra identidad por completo. Ahora la marca se siente clara, profesional y mucho más cercana a nuestros clientes.”</p>
+              <div class="estrellas" aria-label="Calificación de 5 estrellas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </article>
 
-          <article class="testimonial">
-            <div class="testimonial-header">
-              <img class="testimonial-avatar" src="Imagenes/testimonios/cliente-2.jpg" alt="Fotografía de Luis Mendoza" width="298" height="306" loading="lazy">
-              <div class="testimonial-info">
-                <h3>Luis Mendoza</h3>
-                <span>Fundador de Lumen</span>
+            <article class="testimonio" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
+              <div class="encabezado-testimonio">
+                <img class="avatar-testimonio" src="Imagenes/testimonios/cliente-2.jpg" alt="Fotografía de Luis Mendoza" width="298" height="306" loading="lazy">
+                <div class="informacion-testimonio">
+                  <h3>Luis Mendoza</h3>
+                  <span>Fundador de Lumen</span>
+                </div>
+                <i class="fa-solid fa-quote-right cita-testimonio" aria-hidden="true"></i>
               </div>
-              <i class="fa-solid fa-quote-right testimonial-quote" aria-hidden="true"></i>
-            </div>
-            <p class="testimonial-text">“El equipo entendió lo que necesitábamos desde la primera reunión. El sitio quedó rápido, bonito y fácil de administrar.”</p>
-            <div class="stars" aria-label="Calificación de 5 estrellas">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-            </div>
-          </article>
+              <p class="texto-testimonio">“El equipo entendió lo que necesitábamos desde la primera reunión. El sitio quedó rápido, bonito y fácil de administrar.”</p>
+              <div class="estrellas" aria-label="Calificación de 5 estrellas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </article>
 
-          <article class="testimonial">
-            <div class="testimonial-header">
-              <img class="testimonial-avatar" src="Imagenes/testimonios/cliente-3.jpg" alt="Fotografía de Carla Rivas" width="200" height="205" loading="lazy">
-              <div class="testimonial-info">
-                <h3>Carla Rivas</h3>
-                <span>Marketing de Aurora</span>
+            <article class="testimonio" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
+              <div class="encabezado-testimonio">
+                <img class="avatar-testimonio" src="Imagenes/testimonios/cliente-3.jpg" alt="Fotografía de Carla Rivas" width="200" height="205" loading="lazy">
+                <div class="informacion-testimonio">
+                  <h3>Carla Rivas</h3>
+                  <span>Marketing de Aurora</span>
+                </div>
+                <i class="fa-solid fa-quote-right cita-testimonio" aria-hidden="true"></i>
               </div>
-              <i class="fa-solid fa-quote-right testimonial-quote" aria-hidden="true"></i>
-            </div>
-            <p class="testimonial-text">“Los resultados de la campaña superaron lo que esperábamos. La comunicación y el seguimiento fueron excelentes.”</p>
-            <div class="stars" aria-label="Calificación de 5 estrellas">
-              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-            </div>
-          </article>
+              <p class="texto-testimonio">“Los resultados de la campaña superaron lo que esperábamos. La comunicación y el seguimiento fueron excelentes.”</p>
+              <div class="estrellas" aria-label="Calificación de 5 estrellas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </article>
+          </div>
+
+          <div class="carrusel-controles">
+            <button class="carrusel-boton" type="button" data-carrusel-anterior aria-label="Testimonio anterior">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            </button>
+            <div class="carrusel-puntos" id="puntosTestimonios" role="group" aria-label="Seleccionar testimonio"></div>
+            <button class="carrusel-boton" type="button" data-carrusel-siguiente aria-label="Testimonio siguiente">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+          <p class="carrusel-estado solo-lectores" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
 
-    <!-- CONTACTO + FAQ -->
-    <section class="section section--white" id="contacto">
-      <div class="container contact-grid">
-        <div class="contact-info wow fadeInUp">
-          <span class="eyebrow">Contacto</span>
-          <h2 class="section-title">Hablemos de tu proyecto</h2>
-          <p class="section-text">Cuéntanos qué necesita tu marca. Te responderemos con una propuesta clara y sin compromiso.</p>
+    <!-- CONTACTO + PREGUNTAS FRECUENTES -->
+    <section class="seccion seccion--blanca" id="contacto">
+      <div class="contenedor rejilla-contacto">
+        <div class="informacion-contacto wow fadeInUp">
+          <span class="antetitulo">Contacto</span>
+          <h2 class="titulo-seccion">Hablemos de tu proyecto</h2>
+          <p class="texto-seccion">Cuéntanos qué necesita tu marca. Te responderemos con una propuesta clara y sin compromiso.</p>
 
-          <ul class="contact-list">
-            <li class="contact-item">
-              <span class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+          <ul class="lista-contacto">
+            <li class="elemento-contacto">
+              <span class="icono-contacto"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
               <div><strong>Oficina</strong><span>Mérida, Yucatán, México</span></div>
             </li>
-            <li class="contact-item">
-              <span class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+            <li class="elemento-contacto">
+              <span class="icono-contacto"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
               <div><strong>Correo</strong><a href="mailto:hola@jabal.mx">hola@jabal.mx</a></div>
             </li>
-            <li class="contact-item">
-              <span class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+            <li class="elemento-contacto">
+              <span class="icono-contacto"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
               <div><strong>Teléfono</strong><a href="tel:+529991234567">+52 999 123 4567</a></div>
             </li>
-            <li class="contact-item">
-              <span class="contact-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+            <li class="elemento-contacto">
+              <span class="icono-contacto"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
               <div><strong>Horario</strong><span>Lunes a viernes, 9:00 a 18:00</span></div>
             </li>
           </ul>
 
-          <div class="social-links" aria-label="Redes sociales de Jabal">
+          <div class="redes-sociales" aria-label="Redes sociales de Jabal">
             <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
             <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
             <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
           </div>
 
-          <div class="contact-form-card">
+          <div class="tarjeta-formulario">
             <h3>Cuéntanos tu idea</h3>
-            <form class="contact-form" id="formContacto" novalidate>
-              <div class="form-row">
-                <div class="form-group">
-                  <label class="form-label" for="nombre">Nombre</label>
-                  <input class="form-control" id="nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name">
-                  <small class="form-error" data-error-for="nombre"></small>
+            <form class="formulario-contacto" id="formularioContacto" novalidate>
+              <div class="fila-campos">
+                <div class="grupo-campo">
+                  <label class="etiqueta-campo" for="nombre">Nombre</label>
+                  <input class="campo-control" id="nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name">
+                  <small class="error-campo" data-error-for="nombre"></small>
                 </div>
-                <div class="form-group">
-                  <label class="form-label" for="email">Correo</label>
-                  <input class="form-control" id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" autocomplete="email">
-                  <small class="form-error" data-error-for="email"></small>
+                <div class="grupo-campo">
+                  <label class="etiqueta-campo" for="correo">Correo</label>
+                  <input class="campo-control" id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.com" autocomplete="email">
+                  <small class="error-campo" data-error-for="correo"></small>
                 </div>
               </div>
 
-              <div class="form-group">
-                <label class="form-label" for="asunto">Asunto</label>
-                <input class="form-control" id="asunto" name="asunto" type="text" placeholder="¿En qué podemos ayudarte?">
-                <small class="form-error" data-error-for="asunto"></small>
+              <div class="grupo-campo">
+                <label class="etiqueta-campo" for="asunto">Asunto</label>
+                <input class="campo-control" id="asunto" name="asunto" type="text" placeholder="¿En qué podemos ayudarte?">
+                <small class="error-campo" data-error-for="asunto"></small>
               </div>
 
-              <div class="form-group">
-                <label class="form-label" for="mensaje">Mensaje</label>
-                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos un poco sobre tu proyecto"></textarea>
-                <small class="form-error" data-error-for="mensaje"></small>
+              <div class="grupo-campo">
+                <label class="etiqueta-campo" for="mensaje">Mensaje</label>
+                <textarea class="campo-control" id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos un poco sobre tu proyecto"></textarea>
+                <small class="error-campo" data-error-for="mensaje"></small>
               </div>
 
-              <button class="btn btn--primary btn--full" type="submit">Enviar mensaje <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
-              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+              <button class="boton boton--principal boton--completo" type="submit">Enviar mensaje <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+              <p class="estado-formulario" id="estadoFormulario" role="status" aria-live="polite"></p>
             </form>
           </div>
         </div>
 
-        <aside class="faq-panel wow fadeInUp" id="faq" aria-labelledby="faqTitle">
-          <span class="eyebrow">Dudas</span>
-          <h3 id="faqTitle">Preguntas frecuentes</h3>
-          <div class="accordion">
-            <div class="accordion-item">
-              <button class="accordion-header" type="button" aria-expanded="false">
+        <aside class="panel-preguntas wow fadeInUp" id="preguntas" aria-labelledby="tituloPreguntas">
+          <span class="antetitulo">Dudas</span>
+          <h3 id="tituloPreguntas">Preguntas frecuentes</h3>
+          <div class="acordeon">
+            <div class="acordeon-item">
+              <button class="acordeon-encabezado" type="button" aria-expanded="false">
                 <span>¿Cuánto tarda un proyecto?</span>
-                <i class="fa-solid fa-plus accordion-icon" aria-hidden="true"></i>
+                <i class="fa-solid fa-plus acordeon-icono" aria-hidden="true"></i>
               </button>
-              <div class="accordion-panel">
+              <div class="acordeon-panel">
                 <p>Depende del alcance. Una identidad visual puede tomar de 2 a 4 semanas; un sitio web completo, de 4 a 8 semanas.</p>
               </div>
             </div>
 
-            <div class="accordion-item">
-              <button class="accordion-header" type="button" aria-expanded="false">
+            <div class="acordeon-item">
+              <button class="acordeon-encabezado" type="button" aria-expanded="false">
                 <span>¿Trabajan con marcas pequeñas?</span>
-                <i class="fa-solid fa-plus accordion-icon" aria-hidden="true"></i>
+                <i class="fa-solid fa-plus acordeon-icono" aria-hidden="true"></i>
               </button>
-              <div class="accordion-panel">
+              <div class="acordeon-panel">
                 <p>Sí. Adaptamos la propuesta al tamaño y momento de cada negocio, con entregables claros y precios justos.</p>
               </div>
             </div>
 
-            <div class="accordion-item">
-              <button class="accordion-header" type="button" aria-expanded="false">
+            <div class="acordeon-item">
+              <button class="acordeon-encabezado" type="button" aria-expanded="false">
                 <span>¿Cómo es el proceso de trabajo?</span>
-                <i class="fa-solid fa-plus accordion-icon" aria-hidden="true"></i>
+                <i class="fa-solid fa-plus acordeon-icono" aria-hidden="true"></i>
               </button>
-              <div class="accordion-panel">
+              <div class="acordeon-panel">
                 <p>Iniciamos con un diagnóstico, definimos la estrategia, diseñamos, desarrollamos y acompañamos el lanzamiento.</p>
               </div>
             </div>
 
-            <div class="accordion-item">
-              <button class="accordion-header" type="button" aria-expanded="false">
+            <div class="acordeon-item">
+              <button class="acordeon-encabezado" type="button" aria-expanded="false">
                 <span>¿Ofrecen mantenimiento?</span>
-                <i class="fa-solid fa-plus accordion-icon" aria-hidden="true"></i>
+                <i class="fa-solid fa-plus acordeon-icono" aria-hidden="true"></i>
               </button>
-              <div class="accordion-panel">
+              <div class="acordeon-panel">
                 <p>Sí. Contamos con planes de mantenimiento, actualización y soporte para que tu sitio siga funcionando sin problemas.</p>
               </div>
             </div>
@@ -485,19 +496,19 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="#inicio" aria-label="Jabal, ir al inicio">
-            <img class="brand-logo" src="Imagenes/logo-icono.png" alt="Logotipo de Jabal" width="54" height="54" loading="lazy">
-            <span class="brand-text">
+  <footer class="pie-sitio">
+    <div class="contenedor">
+      <div class="rejilla-pie">
+        <div class="pie-marca">
+          <a class="marca" href="#inicio" aria-label="Jabal, ir al inicio">
+            <img class="logo-marca" src="Imagenes/logo-icono.png" alt="Logotipo de Jabal" width="54" height="54" loading="lazy">
+            <span class="texto-marca">
               <strong>JABAL</strong>
               <small>Agencia Creativa</small>
             </span>
           </a>
           <p>Creamos marcas, sitios y campañas que conectan con las personas y hacen crecer los negocios.</p>
-          <div class="footer-social">
+          <div class="redes-pie">
             <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
             <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
@@ -505,8 +516,8 @@
           </div>
         </div>
 
-        <div class="footer-links">
-          <h3 class="footer-title">Enlaces</h3>
+        <div class="enlaces-pie">
+          <h3 class="titulo-pie">Enlaces</h3>
           <ul>
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#servicios">Servicios</a></li>
@@ -515,8 +526,8 @@
           </ul>
         </div>
 
-        <div class="footer-links">
-          <h3 class="footer-title">Servicios</h3>
+        <div class="enlaces-pie">
+          <h3 class="titulo-pie">Servicios</h3>
           <ul>
             <li><a href="#servicios">Branding</a></li>
             <li><a href="#servicios">Diseño web</a></li>
@@ -525,8 +536,8 @@
           </ul>
         </div>
 
-        <div class="footer-contact">
-          <h3 class="footer-title">Contacto</h3>
+        <div class="contacto-pie">
+          <h3 class="titulo-pie">Contacto</h3>
           <address>
             <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mérida, Yucatán, México</p>
             <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:hola@jabal.mx">hola@jabal.mx</a></p>
@@ -535,44 +546,44 @@
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <p>© <span id="year">2026</span> Jabal Agencia Creativa. Proyecto final de Desarrollo Frontend.</p>
+      <div class="pie-inferior">
+        <p>© <span id="anio">2026</span> Jabal Agencia Creativa. Proyecto final de Desarrollo Frontend.</p>
         <a href="#inicio">Volver arriba <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
       </div>
     </div>
   </footer>
 
   <!-- BOTÓN SUBIR -->
-  <a class="back-to-top" id="backToTop" href="#inicio" aria-label="Volver arriba">
+  <a class="volver-arriba" id="volverArriba" href="#inicio" aria-label="Volver arriba">
     <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
   </a>
 
   <!-- MODAL DE PROMOCIÓN -->
-  <div class="modal" id="promoModal" aria-hidden="true">
-    <div class="modal-backdrop" data-close-modal></div>
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
-      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar promoción">
+  <div class="modal" id="modalPromocion" aria-hidden="true">
+    <div class="fondo-modal" data-close-modal></div>
+    <div class="dialogo-modal" role="dialog" aria-modal="true" aria-labelledby="tituloPromocion">
+      <button class="cerrar-modal" type="button" data-close-modal aria-label="Cerrar promoción">
         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
       </button>
-      <div class="modal-icon"><i class="fa-solid fa-gift" aria-hidden="true"></i></div>
-      <span class="eyebrow">Promoción de lanzamiento</span>
-      <h2 id="promoTitle">20% de descuento en tu primer proyecto</h2>
+      <div class="icono-modal"><i class="fa-solid fa-gift" aria-hidden="true"></i></div>
+      <span class="antetitulo">Promoción de lanzamiento</span>
+      <h2 id="tituloPromocion">20% de descuento en tu primer proyecto</h2>
       <p>Si es tu primera vez trabajando con Jabal, llévate un 20% de descuento en tu proyecto de branding o sitio web.</p>
-      <ul class="modal-list">
+      <ul class="lista-modal">
         <li><i class="fa-solid fa-check" aria-hidden="true"></i> Asesoría inicial sin costo</li>
         <li><i class="fa-solid fa-check" aria-hidden="true"></i> Propuesta personalizada</li>
         <li><i class="fa-solid fa-check" aria-hidden="true"></i> Entrega en tiempo y forma</li>
       </ul>
-      <a class="btn btn--primary btn--full" href="#contacto" data-close-modal>Quiero mi cotización <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-      <small class="modal-note">Promoción válida para nuevos clientes durante este mes.</small>
+      <a class="boton boton--principal boton--completo" href="#contacto" data-close-modal>Quiero mi cotización <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <small class="nota-modal">Promoción válida para nuevos clientes durante este mes.</small>
     </div>
   </div>
 
   <script src="js/vendor/jquery.min.js"></script>
   <script src="js/vendor/responsiveslides.min.js"></script>
-  <script src="js/vendor/owl.carousel.min.js"></script>
   <script src="js/vendor/fancybox.umd.js"></script>
   <script src="js/vendor/wow.min.js"></script>
+  <script src="js/carrusel.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

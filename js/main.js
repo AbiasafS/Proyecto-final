@@ -8,125 +8,98 @@
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* ---------- HEADER, VOLVER ARRIBA Y ENLACE ACTIVO ---------- */
-  var header = document.querySelector(".site-header");
-  var backToTop = document.getElementById("backToTop");
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-link[href^='#']"));
-  var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
+  /* ---------- CABECERA, VOLVER ARRIBA Y ENLACE ACTIVO ---------- */
+  var cabecera = document.querySelector(".cabecera-sitio");
+  var volverArriba = document.getElementById("volverArriba");
+  var enlacesNav = Array.prototype.slice.call(document.querySelectorAll(".enlace-navegacion[href^='#']"));
+  var secciones = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
 
-  function updateOnScroll() {
+  function actualizarAlDesplazar() {
     var y = window.scrollY || window.pageYOffset;
 
-    if (header) {
-      header.classList.toggle("scrolled", y > 30);
+    if (cabecera) {
+      cabecera.classList.toggle("desplazado", y > 30);
     }
 
-    if (backToTop) {
-      backToTop.classList.toggle("visible", y > 500);
+    if (volverArriba) {
+      volverArriba.classList.toggle("visible", y > 500);
     }
 
-    if (sections.length && navLinks.length) {
-      var headerHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header")) || 78;
-      var reference = y + headerHeight + 90;
-      var current = sections[0].id;
+    if (secciones.length && enlacesNav.length) {
+      var altoCabecera = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header")) || 78;
+      var referencia = y + altoCabecera + 90;
+      var actual = secciones[0].id;
 
-      sections.forEach(function (section) {
-        if (section.offsetTop <= reference) {
-          current = section.id;
+      secciones.forEach(function (seccion) {
+        if (seccion.offsetTop <= referencia) {
+          actual = seccion.id;
         }
       });
 
-      navLinks.forEach(function (link) {
-        link.classList.toggle("active", link.getAttribute("href") === "#" + current);
+      enlacesNav.forEach(function (enlace) {
+        enlace.classList.toggle("activo", enlace.getAttribute("href") === "#" + actual);
       });
     }
   }
 
-  window.addEventListener("scroll", updateOnScroll, { passive: true });
-  updateOnScroll();
+  window.addEventListener("scroll", actualizarAlDesplazar, { passive: true });
+  actualizarAlDesplazar();
 
-  /* El slider del hero se inicializa con ResponsiveSlides.js en el bloque jQuery. */
+  /* ---------- MENÚ MÓVIL: SOLO UNAS LÍNEAS ---------- */
+  var botonMenu = document.getElementById("botonMenu");
+  var menuPrincipal = document.getElementById("menuPrincipal");
 
-  /* ---------- MENÚ MÓVIL CON JQUERY ---------- */
+  if (botonMenu && menuPrincipal) {
+    botonMenu.addEventListener("click", function () {
+      var abierto = menuPrincipal.classList.toggle("esta-abierto");
+      botonMenu.setAttribute("aria-expanded", String(abierto));
+      botonMenu.setAttribute("aria-label", abierto ? "Cerrar menú" : "Abrir menú");
+    });
+
+    menuPrincipal.addEventListener("click", function (evento) {
+      if (evento.target.closest("a")) {
+        menuPrincipal.classList.remove("esta-abierto");
+        botonMenu.setAttribute("aria-expanded", "false");
+        botonMenu.setAttribute("aria-label", "Abrir menú");
+      }
+    });
+  }
+
+  /* ---------- CARRUSEL DE PORTADA Y ACORDEÓN CON JQUERY ---------- */
   if (window.jQuery) {
     window.jQuery(function ($) {
-      var $header = $(".site-header");
-      var $toggle = $("#menuToggle");
-      var $nav = $("#menuPrincipal");
-
-      function closeMenu() {
-        $nav.removeClass("is-open");
-        $toggle.removeClass("is-open").attr("aria-expanded", "false").attr("aria-label", "Abrir menú");
-        $header.removeClass("menu-open");
-      }
-
-      $toggle.on("click", function () {
-        var isOpen = !$nav.hasClass("is-open");
-        $nav.toggleClass("is-open", isOpen);
-        $toggle.toggleClass("is-open", isOpen).attr("aria-expanded", String(isOpen)).attr("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
-        $header.toggleClass("menu-open", isOpen);
-      });
-
-      $nav.find("a").on("click", closeMenu);
-
-      $(window).on("resize", function () {
-        if (window.innerWidth > 900) {
-          closeMenu();
-        }
-      });
-
-      /* ---------- SLIDER DEL HERO CON RESPONSIVESLIDES.JS ---------- */
       if ($.fn.responsiveSlides) {
-        $("#heroSlider").responsiveSlides({
+        $("#carruselPortada").responsiveSlides({
           auto: !reduceMotion,
           speed: 600,
           timeout: 6000,
           pager: true,
           nav: true,
           pause: true,
-          prevText: '<span class="sr-only">Diapositiva anterior</span><i class="fa-solid fa-arrow-left"></i>',
-          nextText: '<span class="sr-only">Siguiente diapositiva</span><i class="fa-solid fa-arrow-right"></i>',
-          navContainer: "#heroNav"
+          prevText: '<span class="solo-lectores">Diapositiva anterior</span><i class="fa-solid fa-arrow-left"></i>',
+          nextText: '<span class="solo-lectores">Siguiente diapositiva</span><i class="fa-solid fa-arrow-right"></i>',
+          navContainer: "#controlesPortada"
         });
       }
 
-      /* ---------- ACORDEÓN CON JQUERY ---------- */
-      var $items = $(".accordion-item");
-      var $headers = $(".accordion-header");
+      var $items = $(".acordeon-item");
+      var $headers = $(".acordeon-encabezado");
 
       if ($items.length) {
-        $items.first().addClass("active").find(".accordion-panel").show();
-        $items.first().find(".accordion-header").attr("aria-expanded", "true");
+        $items.first().addClass("activo").find(".acordeon-panel").show();
+        $items.first().find(".acordeon-encabezado").attr("aria-expanded", "true");
 
         $headers.on("click", function () {
-          var $item = $(this).closest(".accordion-item");
-          var isActive = $item.hasClass("active");
+          var $item = $(this).closest(".acordeon-item");
+          var activo = $item.hasClass("activo");
 
-          $items.removeClass("active").find(".accordion-panel").stop(true, true).slideUp(220);
+          $items.removeClass("activo").find(".acordeon-panel").stop(true, true).slideUp(220);
           $headers.attr("aria-expanded", "false");
 
-          if (!isActive) {
-            $item.addClass("active");
+          if (!activo) {
+            $item.addClass("activo");
             $(this).attr("aria-expanded", "true");
-            $item.find(".accordion-panel").stop(true, true).slideDown(220);
-          }
-        });
-      }
-
-      /* ---------- CARRUSEL DE TESTIMONIOS (OWL CAROUSEL) ---------- */
-      if ($.fn.owlCarousel) {
-        $("#testimoniosCarrusel").owlCarousel({
-          loop: true,
-          margin: 24,
-          nav: false,
-          dots: true,
-          autoplay: !reduceMotion,
-          autoplayTimeout: 6000,
-          autoplayHoverPause: true,
-          smartSpeed: 600,
-          responsive: {
-            0: { items: 1 },
-            768: { items: 2 }
+            $item.find(".acordeon-panel").stop(true, true).slideDown(220);
           }
         });
       }
@@ -134,7 +107,7 @@
   }
 
   /* ---------- MODAL ---------- */
-  var modal = document.getElementById("promoModal");
+  var modal = document.getElementById("modalPromocion");
   var openModalButtons = document.querySelectorAll("[data-open-modal]");
   var closeModalButtons = modal ? modal.querySelectorAll("[data-close-modal]") : [];
   var lastFocused = null;
@@ -144,11 +117,11 @@
       return;
     }
     lastFocused = document.activeElement;
-    modal.classList.add("is-open");
+    modal.classList.add("esta-abierto");
     modal.setAttribute("aria-hidden", "false");
-    document.body.classList.add("modal-open");
+    document.body.classList.add("modal-abierto");
 
-    var closeButton = modal.querySelector(".modal-close");
+    var closeButton = modal.querySelector(".cerrar-modal");
     if (closeButton) {
       window.setTimeout(function () {
         closeButton.focus();
@@ -160,9 +133,9 @@
     if (!modal) {
       return;
     }
-    modal.classList.remove("is-open");
+    modal.classList.remove("esta-abierto");
     modal.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("modal-open");
+    document.body.classList.remove("modal-abierto");
 
     if (lastFocused) {
       lastFocused.focus();
@@ -178,16 +151,16 @@
   });
 
   document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && modal && modal.classList.contains("is-open")) {
+    if (event.key === "Escape" && modal && modal.classList.contains("esta-abierto")) {
       closeModal();
     }
   });
 
   /* ---------- VALIDACIÓN DEL FORMULARIO ---------- */
-  var form = document.getElementById("formContacto");
+  var form = document.getElementById("formularioContacto");
 
   if (form) {
-    var status = document.getElementById("formStatus");
+    var status = document.getElementById("estadoFormulario");
     var fields = {
       nombre: {
         input: document.getElementById("nombre"),
@@ -196,8 +169,8 @@
           return value.trim().length >= 3;
         }
       },
-      email: {
-        input: document.getElementById("email"),
+      correo: {
+        input: document.getElementById("correo"),
         message: "Escribe un correo electrónico válido.",
         valid: function (value) {
           return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value.trim());
@@ -226,7 +199,7 @@
       }
 
       var error = document.querySelector('[data-error-for="' + key + '"]');
-      field.input.classList.toggle("invalid", Boolean(message));
+      field.input.classList.toggle("invalido", Boolean(message));
       field.input.setAttribute("aria-invalid", message ? "true" : "false");
 
       if (error) {
@@ -261,7 +234,7 @@
       }
 
       field.input.addEventListener("input", function () {
-        if (field.input.classList.contains("invalid") && field.valid(field.input.value)) {
+        if (field.input.classList.contains("invalido") && field.valid(field.input.value)) {
           setError(key, "");
         }
       });
@@ -273,14 +246,14 @@
       if (!validateForm()) {
         if (status) {
           status.textContent = "Revisa los campos marcados en rojo.";
-          status.className = "form-status error";
+          status.className = "estado-formulario error";
         }
         return;
       }
 
       if (status) {
         status.textContent = "¡Gracias! Tu mensaje fue enviado correctamente. Te contactaremos pronto.";
-        status.className = "form-status success";
+        status.className = "estado-formulario exito";
       }
 
       form.reset();
@@ -302,10 +275,10 @@
     }).init();
   }
 
-  /* ---------- AÑO DEL FOOTER ---------- */
-  var year = document.getElementById("year");
-  if (year) {
-    year.textContent = String(new Date().getFullYear());
+  /* ---------- AÑO DEL PIE ---------- */
+  var anio = document.getElementById("anio");
+  if (anio) {
+    anio.textContent = String(new Date().getFullYear());
   }
 
   /* ---------- FANCYBOX ---------- */
