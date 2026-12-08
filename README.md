@@ -14,6 +14,11 @@ python3 -m http.server 5500
 
 Después abrir `http://127.0.0.1:5500/`.
 
+## Slider y animaciones
+
+- El hero es una lista `<ul class="rslides" id="heroSlider">`. En `js/main.js` se inicializa con ResponsiveSlides.js; las flechas y los puntos se generan dentro de `#heroNav`.
+- Las secciones que aparecen al hacer scroll llevan las clases `wow fadeInUp`. WOW.js se inicializa al final de `js/main.js` y usa Animate.css para la animación.
+
 ## Estructura
 
 ```text
@@ -21,10 +26,10 @@ Proyecto final/
 ├── index.html
 ├── css/
 │   ├── style.css
-│   └── vendor/          # Owl Carousel y Fancybox
+│   └── vendor/          # Owl Carousel, Fancybox, Animate.css
 ├── js/
 │   ├── main.js
-│   └── vendor/          # jQuery, Owl Carousel y Fancybox
+│   └── vendor/          # jQuery, ResponsiveSlides, Owl Carousel, Fancybox y WOW.js
 ├── Imagenes/
 │   ├── hero/
 │   ├── proyectos/
@@ -44,7 +49,7 @@ Proyecto final/
 5. **Etiquetas semánticas, Flexbox y Grid:** `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`; grids en servicios, proyectos, contacto y footer.
 6. **Imágenes del tema:** fotografías locales optimizadas en `Imagenes/`.
 7. **Filtros CSS:** `filter` en las imágenes del hero, "Nosotros" y proyectos.
-8. **Slider de fotos con JavaScript:** hero con flechas, puntos y texto distinto por diapositiva.
+8. **Slider de fotos con JavaScript:** hero con **ResponsiveSlides.js**, flechas, puntos y texto distinto por diapositiva.
 9. **Botón para subir:** enlace fijo `#backToTop` hacia `#inicio`.
 10. **Paleta de 3 colores:** negro, verde y blanco/gris claro.
 11. **Dos tipografías:** Montserrat para títulos y Open Sans para texto.
@@ -54,7 +59,7 @@ Proyecto final/
 15. **Sombras y transparencias:** overlay absoluto con `rgba` en las tarjetas de proyectos al hacer hover.
 16. **Formulario con validación:** formulario de contacto validado con JavaScript.
 17. **Transition y transform:** botones, tarjetas, imágenes, menú y modal.
-18. **Animaciones:** `@keyframes` para el hero, formas, scroll reveal y botón de bajar.
+18. **Animaciones:** `@keyframes` para el hero, formas y botón de bajar; aparición de secciones con **WOW.js + Animate.css**.
 19. **Video responsive:** video local `Imagenes/video/agencia.mp4` dentro de un contenedor 16:9.
 20. **Parallax:** fondo con `background-attachment: fixed` en la sección del video.
 21. **Acordeón con jQuery:** preguntas frecuentes en la sección de contacto.
@@ -66,7 +71,7 @@ Proyecto final/
 ## Notas
 
 - El video y las imágenes están dentro del proyecto para que la página funcione sin depender de un servicio externo.
-- Las librerías de jQuery, Owl Carousel y Fancybox están en `js/vendor` y `css/vendor`.
+- Las librerías de jQuery, ResponsiveSlides, Owl Carousel, Fancybox, WOW.js y Animate.css están en `js/vendor` y `css/vendor`.
 - Solo las tipografías de Google Fonts y los iconos de Font Awesome se cargan por CDN.
 - Las fotografías del template y el video de Pexels se utilizan con fines educativos.
 - El formulario es demostrativo: valida los campos y muestra un mensaje, pero no envía correos a un servidor.

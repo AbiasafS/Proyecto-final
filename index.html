@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/vendor/owl.carousel.min.css">
   <link rel="stylesheet" href="css/vendor/owl.theme.default.min.css">
   <link rel="stylesheet" href="css/vendor/fancybox.css">
+  <link rel="stylesheet" href="css/vendor/animate.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -51,10 +52,10 @@
   </header>
 
   <main id="contenido">
-    <!-- HERO / SLIDE DE FOTOS -->
+    <!-- HERO / SLIDER CON RESPONSIVESLIDES.JS -->
     <section class="hero" id="inicio" aria-label="Presentación de la agencia">
-      <div class="hero-slider" id="heroSlider">
-        <article class="hero-slide is-active" aria-hidden="false">
+      <ul class="rslides hero-slider" id="heroSlider">
+        <li>
           <img class="hero-img" src="Imagenes/hero/hero-1.jpg" alt="Equipo creativo trabajando en una oficina moderna" width="1600" height="1068" fetchpriority="high">
           <div class="hero-overlay"></div>
           <div class="container hero-content">
@@ -66,9 +67,9 @@
               <button class="btn btn--ghost" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
             </div>
           </div>
-        </article>
+        </li>
 
-        <article class="hero-slide" aria-hidden="true">
+        <li>
           <img class="hero-img" src="Imagenes/hero/hero-2.jpg" alt="Diseñadora trabajando en una mesa de trabajo" width="1600" height="1068" loading="lazy">
           <div class="hero-overlay"></div>
           <div class="container hero-content">
@@ -80,9 +81,9 @@
               <button class="btn btn--ghost" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
             </div>
           </div>
-        </article>
+        </li>
 
-        <article class="hero-slide" aria-hidden="true">
+        <li>
           <img class="hero-img" src="Imagenes/hero/hero-3.jpg" alt="Espacio de trabajo creativo con computadoras" width="1600" height="1067" loading="lazy">
           <div class="hero-overlay"></div>
           <div class="container hero-content">
@@ -94,16 +95,11 @@
               <button class="btn btn--ghost" type="button" data-open-modal><i class="fa-solid fa-tag"></i> Ver promoción</button>
             </div>
           </div>
-        </article>
-      </div>
+        </li>
+      </ul>
 
-      <button class="hero-arrow hero-arrow--prev" id="heroPrev" type="button" aria-label="Diapositiva anterior">
-        <i class="fa-solid fa-arrow-left"></i>
-      </button>
-      <button class="hero-arrow hero-arrow--next" id="heroNext" type="button" aria-label="Siguiente diapositiva">
-        <i class="fa-solid fa-arrow-right"></i>
-      </button>
-      <div class="hero-dots" id="heroDots" aria-label="Seleccionar diapositiva"></div>
+      <!-- ResponsiveSlides coloca aquí las flechas y los puntos -->
+      <div class="hero-controls" id="heroNav"></div>
 
       <span class="shape shape--circle" aria-hidden="true"></span>
       <span class="shape shape--square" aria-hidden="true"></span>
@@ -139,49 +135,49 @@
     <!-- SERVICIOS -->
     <section class="section section--light" id="servicios">
       <div class="container">
-        <header class="section-header section-header--center" data-reveal>
+        <header class="section-header section-header--center wow fadeInUp">
           <span class="eyebrow">Servicios</span>
           <h2 class="section-title">Todo lo que tu marca necesita</h2>
           <p class="section-text">Combinamos creatividad y estrategia para construir marcas claras, memorables y listas para crecer.</p>
         </header>
 
         <div class="services-grid">
-          <article class="service-card" data-reveal>
+          <article class="service-card wow fadeInUp">
             <div class="service-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
             <h3>Branding e identidad</h3>
             <p>Creamos logotipos, paletas y sistemas visuales con personalidad propia.</p>
             <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card" data-reveal>
+          <article class="service-card wow fadeInUp">
             <div class="service-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
             <h3>Diseño y desarrollo web</h3>
             <p>Sitios rápidos, responsivos y pensados para convertir visitas en clientes.</p>
             <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card" data-reveal>
+          <article class="service-card wow fadeInUp">
             <div class="service-icon"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i></div>
             <h3>Marketing digital</h3>
             <p>Contenido y campañas que conectan con tu audiencia en el momento correcto.</p>
             <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card" data-reveal>
+          <article class="service-card wow fadeInUp">
             <div class="service-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
             <h3>Aplicaciones móviles</h3>
             <p>Experiencias ágiles y funcionales para tus clientes desde cualquier dispositivo.</p>
             <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card" data-reveal>
+          <article class="service-card wow fadeInUp">
             <div class="service-icon"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></div>
             <h3>Diseño UI/UX</h3>
             <p>Interfaces limpias e intuitivas que hacen fácil lo que tu usuario necesita.</p>
             <a class="service-link" href="#contacto">Saber más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
 
-          <article class="service-card" data-reveal>
+          <article class="service-card wow fadeInUp">
             <div class="service-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
             <h3>SEO y analítica</h3>
             <p>Medimos, optimizamos y mejoramos la visibilidad de tu negocio en buscadores.</p>
@@ -194,7 +190,7 @@
     <!-- NOSOTROS -->
     <section class="section section--white" id="nosotros">
       <div class="container about">
-        <div class="about-media" data-reveal>
+        <div class="about-media wow fadeInUp">
           <span class="about-shape" aria-hidden="true"></span>
           <img class="about-img" src="Imagenes/nosotros.jpg" alt="Equipo de Jabal trabajando en una junta creativa" width="700" height="600" loading="lazy">
           <div class="about-badge">
@@ -203,7 +199,7 @@
           </div>
         </div>
 
-        <div class="about-content" data-reveal>
+        <div class="about-content wow fadeInUp">
           <span class="eyebrow">Nosotros</span>
           <h2 class="section-title">Ideas simples, resultados grandes</h2>
           <p>En Jabal creemos que una buena idea no necesita ruido. Necesita claridad, una estrategia sólida y un equipo que la ejecute con detalle.</p>
@@ -222,7 +218,7 @@
 
     <!-- VIDEO + PARALLAX -->
     <section class="video-section" aria-label="Video de presentación">
-      <div class="container video-content" data-reveal>
+      <div class="container video-content wow fadeInUp">
         <span class="eyebrow eyebrow--light">Conócenos</span>
         <h2 class="section-title">Así trabajamos en Jabal</h2>
         <p class="section-text">Un vistazo a nuestro proceso creativo y a la forma en que convertimos ideas en proyectos reales.</p>
@@ -238,14 +234,14 @@
     <!-- PROYECTOS + FANCYBOX -->
     <section class="section section--light" id="proyectos">
       <div class="container">
-        <header class="section-header section-header--center" data-reveal>
+        <header class="section-header section-header--center wow fadeInUp">
           <span class="eyebrow">Proyectos</span>
           <h2 class="section-title">Trabajos que hablan por nosotros</h2>
           <p class="section-text">Una selección de marcas, sitios y campañas que hemos desarrollado para clientes de distintos giros.</p>
         </header>
 
         <div class="projects-grid">
-          <article class="project-card" data-reveal>
+          <article class="project-card wow fadeInUp">
             <a class="project-link" href="Imagenes/proyectos/proyecto-1.jpg" data-fancybox="proyectos" data-caption="Identidad Nova — Branding">
               <img class="project-img" src="Imagenes/proyectos/proyecto-1.jpg" alt="Proyecto de identidad visual para Nova" width="800" height="600" loading="lazy">
               <div class="project-overlay">
@@ -256,7 +252,7 @@
             </a>
           </article>
 
-          <article class="project-card" data-reveal>
+          <article class="project-card wow fadeInUp">
             <a class="project-link" href="Imagenes/proyectos/proyecto-2.jpg" data-fancybox="proyectos" data-caption="E-commerce Lumen — Diseño web">
               <img class="project-img" src="Imagenes/proyectos/proyecto-2.jpg" alt="Proyecto de tienda en línea para Lumen" width="800" height="600" loading="lazy">
               <div class="project-overlay">
@@ -267,7 +263,7 @@
             </a>
           </article>
 
-          <article class="project-card" data-reveal>
+          <article class="project-card wow fadeInUp">
             <a class="project-link" href="Imagenes/proyectos/proyecto-3.jpg" data-fancybox="proyectos" data-caption="Campaña Aurora — Marketing digital">
               <img class="project-img" src="Imagenes/proyectos/proyecto-3.jpg" alt="Proyecto de campaña digital para Aurora" width="800" height="600" loading="lazy">
               <div class="project-overlay">
@@ -278,7 +274,7 @@
             </a>
           </article>
 
-          <article class="project-card" data-reveal>
+          <article class="project-card wow fadeInUp">
             <a class="project-link" href="Imagenes/proyectos/proyecto-4.jpg" data-fancybox="proyectos" data-caption="App Move — Desarrollo móvil">
               <img class="project-img" src="Imagenes/proyectos/proyecto-4.jpg" alt="Proyecto de aplicación móvil Move" width="800" height="600" loading="lazy">
               <div class="project-overlay">
@@ -289,7 +285,7 @@
             </a>
           </article>
 
-          <article class="project-card" data-reveal>
+          <article class="project-card wow fadeInUp">
             <a class="project-link" href="Imagenes/proyectos/proyecto-5.jpg" data-fancybox="proyectos" data-caption="Editorial Bruma — Diseño UI/UX">
               <img class="project-img" src="Imagenes/proyectos/proyecto-5.jpg" alt="Proyecto editorial Bruma" width="800" height="600" loading="lazy">
               <div class="project-overlay">
@@ -300,7 +296,7 @@
             </a>
           </article>
 
-          <article class="project-card" data-reveal>
+          <article class="project-card wow fadeInUp">
             <a class="project-link" href="Imagenes/proyectos/proyecto-6.jpg" data-fancybox="proyectos" data-caption="SEO Atlas — Posicionamiento web">
               <img class="project-img" src="Imagenes/proyectos/proyecto-6.jpg" alt="Proyecto de posicionamiento web para Atlas" width="800" height="600" loading="lazy">
               <div class="project-overlay">
@@ -317,7 +313,7 @@
     <!-- TESTIMONIOS / OWL CAROUSEL -->
     <section class="section section--dark" id="testimonios">
       <div class="container">
-        <header class="section-header section-header--light" data-reveal>
+        <header class="section-header section-header--light wow fadeInUp">
           <span class="eyebrow">Testimonios</span>
           <h2 class="section-title">Lo que dicen nuestros clientes</h2>
           <p class="section-text">Relaciones cercanas y resultados que se notan. Esto es lo que opinan quienes han trabajado con nosotros.</p>
@@ -375,7 +371,7 @@
     <!-- CONTACTO + FAQ -->
     <section class="section section--white" id="contacto">
       <div class="container contact-grid">
-        <div class="contact-info" data-reveal>
+        <div class="contact-info wow fadeInUp">
           <span class="eyebrow">Contacto</span>
           <h2 class="section-title">Hablemos de tu proyecto</h2>
           <p class="section-text">Cuéntanos qué necesita tu marca. Te responderemos con una propuesta clara y sin compromiso.</p>
@@ -440,7 +436,7 @@
           </div>
         </div>
 
-        <aside class="faq-panel" id="faq" data-reveal aria-labelledby="faqTitle">
+        <aside class="faq-panel wow fadeInUp" id="faq" aria-labelledby="faqTitle">
           <span class="eyebrow">Dudas</span>
           <h3 id="faqTitle">Preguntas frecuentes</h3>
           <div class="accordion">
@@ -573,8 +569,10 @@
   </div>
 
   <script src="js/vendor/jquery.min.js"></script>
+  <script src="js/vendor/responsiveslides.min.js"></script>
   <script src="js/vendor/owl.carousel.min.js"></script>
   <script src="js/vendor/fancybox.umd.js"></script>
+  <script src="js/vendor/wow.min.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

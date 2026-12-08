@@ -45,97 +45,7 @@
   window.addEventListener("scroll", updateOnScroll, { passive: true });
   updateOnScroll();
 
-  /* ---------- SLIDER DEL HERO ---------- */
-  var heroSlider = document.getElementById("heroSlider");
-  var heroPrev = document.getElementById("heroPrev");
-  var heroNext = document.getElementById("heroNext");
-  var heroDots = document.getElementById("heroDots");
-
-  if (heroSlider && heroPrev && heroNext && heroDots) {
-    var slides = Array.prototype.slice.call(heroSlider.querySelectorAll(".hero-slide"));
-    var currentSlide = 0;
-    var autoplay = null;
-    var dots = [];
-
-    slides.forEach(function (slide, index) {
-      var dot = document.createElement("button");
-      dot.type = "button";
-      dot.className = "hero-dot" + (index === 0 ? " is-active" : "");
-      dot.setAttribute("aria-label", "Ir a la diapositiva " + (index + 1));
-      dot.addEventListener("click", function () {
-        showSlide(index);
-        restartAutoplay();
-      });
-      heroDots.appendChild(dot);
-      dots.push(dot);
-    });
-
-    function showSlide(index) {
-      currentSlide = (index + slides.length) % slides.length;
-
-      slides.forEach(function (slide, i) {
-        var active = i === currentSlide;
-        slide.classList.toggle("is-active", active);
-        slide.setAttribute("aria-hidden", active ? "false" : "true");
-      });
-
-      dots.forEach(function (dot, i) {
-        dot.classList.toggle("is-active", i === currentSlide);
-      });
-    }
-
-    function nextSlide() {
-      showSlide(currentSlide + 1);
-    }
-
-    function prevSlide() {
-      showSlide(currentSlide - 1);
-    }
-
-    function startAutoplay() {
-      if (reduceMotion) {
-        return;
-      }
-      stopAutoplay();
-      autoplay = window.setInterval(nextSlide, 7000);
-    }
-
-    function stopAutoplay() {
-      if (autoplay) {
-        window.clearInterval(autoplay);
-        autoplay = null;
-      }
-    }
-
-    function restartAutoplay() {
-      stopAutoplay();
-      startAutoplay();
-    }
-
-    heroNext.addEventListener("click", function () {
-      nextSlide();
-      restartAutoplay();
-    });
-
-    heroPrev.addEventListener("click", function () {
-      prevSlide();
-      restartAutoplay();
-    });
-
-    heroSlider.addEventListener("mouseenter", stopAutoplay);
-    heroSlider.addEventListener("mouseleave", startAutoplay);
-
-    document.addEventListener("visibilitychange", function () {
-      if (document.hidden) {
-        stopAutoplay();
-      } else {
-        startAutoplay();
-      }
-    });
-
-    showSlide(0);
-    startAutoplay();
-  }
+  /* El slider del hero se inicializa con ResponsiveSlides.js en el bloque jQuery. */
 
   /* ---------- MENÚ MÓVIL CON JQUERY ---------- */
   if (window.jQuery) {
@@ -164,6 +74,21 @@
           closeMenu();
         }
       });
+
+      /* ---------- SLIDER DEL HERO CON RESPONSIVESLIDES.JS ---------- */
+      if ($.fn.responsiveSlides) {
+        $("#heroSlider").responsiveSlides({
+          auto: !reduceMotion,
+          speed: 600,
+          timeout: 6000,
+          pager: true,
+          nav: true,
+          pause: true,
+          prevText: '<span class="sr-only">Diapositiva anterior</span><i class="fa-solid fa-arrow-left"></i>',
+          nextText: '<span class="sr-only">Siguiente diapositiva</span><i class="fa-solid fa-arrow-right"></i>',
+          navContainer: "#heroNav"
+        });
+      }
 
       /* ---------- ACORDEÓN CON JQUERY ---------- */
       var $items = $(".accordion-item");
@@ -365,29 +290,16 @@
     });
   }
 
-  /* ---------- REVELADO AL HACER SCROLL ---------- */
-  var revealElements = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
-
-  if ("IntersectionObserver" in window && revealElements.length) {
-    revealElements.forEach(function (element) {
-      element.classList.add("reveal");
-    });
-
-    var revealObserver = new IntersectionObserver(
-      function (entries, observer) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.15 }
-    );
-
-    revealElements.forEach(function (element) {
-      revealObserver.observe(element);
-    });
+  /* ---------- ANIMACIONES AL HACER SCROLL CON WOW.JS ---------- */
+  if (!reduceMotion && window.WOW) {
+    new window.WOW({
+      offset: 80,
+      mobile: true,
+      live: true,
+      callback: function (box) {
+        box.style.visibility = "visible";
+      }
+    }).init();
   }
 
   /* ---------- AÑO DEL FOOTER ---------- */
