@@ -49,12 +49,12 @@ Proyecto final/
 ## Requerimientos cubiertos
 
 1. **Landing page con menú de anclas:** `index.html` y enlaces `#inicio`, `#servicios`, etc.
-2. **Menú móvil desplegable:** hamburguesa con CSS y unas pocas líneas de JavaScript en `js/main.js`.
+2. **Menú móvil desplegable:** hamburguesa con CSS y solo tres líneas de JavaScript en `js/main.js`.
 3. **Responsive para 430 px y 1200 px:** estilos base y media queries en `css/style.css`.
 4. **Media queries:** bloques `max-width: 900px`, `600px` y `430px`.
 5. **Etiquetas semánticas, Flexbox y Grid:** `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`; grids en servicios, proyectos, contacto y footer.
 6. **Imágenes del tema:** fotografías locales optimizadas en `Imagenes/`.
-7. **Filtros CSS:** `filter` en las imágenes del hero, "Nosotros" y proyectos.
+7. **Efectos de color en imágenes:** capas `rgba` sobre el hero y las tarjetas de proyectos, sin usar `filter`.
 8. **Slider de fotos con JavaScript:** hero con **ResponsiveSlides.js**, flechas, puntos y texto distinto por diapositiva.
 9. **Botón para subir:** enlace fijo `#volverArriba` hacia `#inicio`.
 10. **Paleta de 3 colores:** negro, verde y blanco/gris claro.
@@ -64,13 +64,13 @@ Proyecto final/
 14. **Formas geométricas CSS:** círculo, cuadrado y triángulo en el hero; forma circular en "Nosotros".
 15. **Sombras y transparencias:** overlay absoluto con `rgba` en las tarjetas de proyectos al hacer hover.
 16. **Formulario con validación:** formulario de contacto validado con JavaScript.
-17. **Transition y transform:** botones, tarjetas, imágenes, menú y modal.
+17. **Transition y transform:** botones, tarjetas, imágenes y modal.
 18. **Animaciones:** `@keyframes` para el hero, formas y botón de bajar; aparición de secciones con **WOW.js + Animate.css**.
 19. **Video responsive:** video local `Imagenes/video/agencia.mp4` dentro de un contenedor 16:9.
 20. **Parallax:** fondo con `background-attachment: fixed` en la sección del video.
 21. **Acordeón con jQuery:** preguntas frecuentes en la sección de contacto.
 22. **Fancybox:** galería de proyectos con `data-fancybox`.
-23. **Modal:** ventana de promoción con cierre, fondo oscuro y foco.
+23. **Modal:** ventana de promoción con cierre mediante botón, fondo y tecla Escape.
 24. **Carrusel de testimonios:** scroll snap nativo y `js/carrusel.js` con controles, puntos y accesibilidad.
 25. **GitHub:** URL del repositorio en `enlace_github.txt`.
 
@@ -81,4 +81,5 @@ Proyecto final/
 - Solo las tipografías de Google Fonts y los iconos de Font Awesome se cargan por CDN.
 - Las fotografías del template y el video de Pexels se utilizan con fines educativos.
 - El formulario es demostrativo: valida los campos y muestra un mensaje, pero no envía correos a un servidor.
+- La cabecera se mantiene fija solo con CSS. El único JavaScript relacionado es el menú móvil, que alterna la clase `abierto` en tres líneas.
 - La URL de `enlace_github.txt` es la del repositorio destino. Si el repositorio se publica con otro nombre, actualiza esa URL.
