@@ -14,6 +14,10 @@ python3 -m http.server 5500
 
 Después abrir `http://127.0.0.1:5500/`.
 
+## Estilos
+
+`css/style.css` está organizado por secciones y usa variables CSS para los colores y las tipografías. Flexbox se utiliza en la cabecera, los botones y los controles; Grid se utiliza en las rejillas de servicios, proyectos, contacto y pie de página. Los valores son sencillos y se ajustan con las media queries de `900px`, `600px` y `430px`.
+
 ## Carruseles y animaciones
 
 - La portada es una lista `<ul class="rslides carrusel-portada" id="carruselPortada">`. En `js/main.js` se inicializa con ResponsiveSlides.js; las flechas y los puntos se generan dentro de `#controlesPortada`.
